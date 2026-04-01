@@ -1,0 +1,7 @@
+# Sensitive local auth
+.pi/agent/auth.json
+
+# Local binaries / machine-specific artifacts
+.pi/agent/bin/
+.pi/agent/sessions/
+.DS_Store

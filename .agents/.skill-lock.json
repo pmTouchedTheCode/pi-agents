@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "skills": {
+    "push-notification-best-practices": {
+      "source": "clix-so/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/clix-so/skills.git",
+      "skillPath": "skills/push-notification-best-practices/SKILL.md",
+      "skillFolderHash": "0d2a3600caeedcb12794025c08901f952190c3cd",
+      "installedAt": "2026-01-26T05:50:37.714Z",
+      "updatedAt": "2026-01-26T05:50:37.714Z"
+    },
+    "push-notification-designer": {
+      "source": "clix-so/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/clix-so/skills.git",
+      "skillPath": "skills/push-notification-designer/SKILL.md",
+      "skillFolderHash": "2f95e335323f397bdc406d6e5bdc2002bfc69644",
+      "installedAt": "2026-02-19T20:01:44.991Z",
+      "updatedAt": "2026-02-19T20:01:44.991Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "c2f31172b6f256272305a5e6e7228b258446899f",
+      "installedAt": "2026-02-19T20:01:59.323Z",
+      "updatedAt": "2026-02-19T20:01:59.323Z"
+    },
+    "openclix-analytics": {
+      "source": "openclix/openclix",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclix/openclix.git",
+      "skillPath": "skills/openclix-analytics/SKILL.md",
+      "skillFolderHash": "bee41ed87da38e6a9395fd4551579a4917db898a",
+      "installedAt": "2026-03-03T21:17:19.009Z",
+      "updatedAt": "2026-03-05T02:19:45.571Z"
+    },
+    "openclix-design-campaigns": {
+      "source": "openclix/openclix",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclix/openclix.git",
+      "skillPath": "skills/openclix-design-campaigns/SKILL.md",
+      "skillFolderHash": "f92487bd2a2ebbbd41074b5a63ea4be9ea211105",
+      "installedAt": "2026-03-03T21:17:19.096Z",
+      "updatedAt": "2026-03-05T02:19:45.651Z"
+    },
+    "openclix-init": {
+      "source": "openclix/openclix",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclix/openclix.git",
+      "skillPath": "skills/openclix-init/SKILL.md",
+      "skillFolderHash": "ab0457dbd48c58157c9dd654f7e945f06f7ef031",
+      "installedAt": "2026-03-03T21:17:19.261Z",
+      "updatedAt": "2026-03-05T02:19:45.732Z"
+    },
+    "openclix-update-campaigns": {
+      "source": "openclix/openclix",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openclix/openclix.git",
+      "skillPath": "skills/openclix-update-campaigns/SKILL.md",
+      "skillFolderHash": "8528553f43017f4a35218580c4c16b1678430742",
+      "installedAt": "2026-03-03T21:17:19.351Z",
+      "updatedAt": "2026-03-05T02:19:45.817Z"
+    }
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-cli",
+    "opencode",
+    "claude-code"
+  ],
+  "dismissed": {
+    "findSkillsPrompt": true
+  }
+}
